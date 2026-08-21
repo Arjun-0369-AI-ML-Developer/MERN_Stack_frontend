@@ -126,7 +126,7 @@ myRestro-frontend/
 ## 🙋‍♂️ Author
 
 **Arjun Kashyap**  
-📧 [kashyaparjun083@@gmail.com](mailto:kashyaparjun083@gmail.com)  
+📧 [kashyaparjun083@gmail.com](mailto:kashyaparjun083@gmail.com)  
 🌐 [GitHub Profile](https://github.com/Arjun-0369-AI-ML-Developer)
 
 ---
